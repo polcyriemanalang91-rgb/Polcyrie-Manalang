@@ -176,8 +176,7 @@ export const initialPortfolioData: PortfolioData = {
         "Strengthened ability to analyze community needs, translate them into system solutions, and build confidence in applying IT knowledge to governance challenges."
       ],
       technologies: ["Visual Studio", "PHP", "JavaScript", "CSS", "XAMPP"],
-      image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80",
-      githubUrl: "https://github.com/polcyriemanalang91-rgb/smartcampus-hub"
+      image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80"
     },
     {
       id: "Photography-Reservation-System",
@@ -252,28 +251,6 @@ export const initialPortfolioData: PortfolioData = {
       image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80",
       githubUrl: "https://github.com/polcyriemanalang91-rgb/NEUSTlibrary"
     },
-    {
-      id: "scholar-link",
-      title: "ScholarLink - Student Peer Tutoring Network",
-      subtitle: "Hackathon Finalist Project",
-      category: "Academic",
-      featured: false,
-      description: "A collaborative web tool designed to connect students needing study support with qualified student mentors in their specific courses.",
-      detailedDescription: "Developed during the 48-hour Campus Innovation Hackathon. ScholarLink won 2nd place for Educational Impact by introducing subject-based study circles and instant schedule matching.",
-      keyFeatures: [
-        "Course-code matching algorithm pairing students with available mentors",
-        "Built-in session scheduler with calendar sync",
-        "Post-session feedback and peer endorsement system",
-        "Clean, responsive layout accessible on both mobile and laptop browsers"
-      ],
-      learningOutcomes: [
-        "Rapid prototyping and MVP prioritization under strict time constraints",
-        "Effective asynchronous state handling and form error handling",
-        "Pitching technical ideas concisely to faculty judges and industry sponsors"
-      ],
-      technologies: ["React", "JavaScript", "Tailwind CSS", "Firebase Auth", "Lucide Icons"],
-      image: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1000&q=80",
-      githubUrl: "https://github.com/polcyriemanalang91-rgb/scholarlink"
-    }
+    
   ]
 };
